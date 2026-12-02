@@ -8,9 +8,8 @@
   "conf": {
     "font": {
       "type": "enum",
-      "default": "font",
+      "default": "fontaseprite",
       "values": [
-        "font",
         "fontaseprite",
         "fonthoru"
       ],
